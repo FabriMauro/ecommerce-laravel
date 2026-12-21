@@ -8,5 +8,6 @@
 </head>
 <body>
     <h2>Acerca de </h2>
+    <h3>{{ $product }}</h3>
 </body>
 </html>

@@ -6,6 +6,11 @@ Route::get('/', function () {
     return view('welcome');
 });
 
+
+Route::get('/about', function () {
+    return view('about');
+});
+
 //Ruta opcional, en este caso el parámetro es 'name' y es opcional, si no se pasa se asigna un valor por defecto
 Route::get('user/{name?}', function ($name = 'Usuario por defecto') {
     return 'This is the user page with Name: ' . $name;

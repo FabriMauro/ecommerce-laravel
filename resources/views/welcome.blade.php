@@ -11,15 +11,24 @@
     @php
         echo 'hello por php';
     @endphp
-    {{-- Ciclo for --}}
 
+    <h1>Lista de productos</h1>
+    <ul>
+        @foreach($products as $product)
+            <li>{{ $product }}</li>
+        @endforeach
+    </ul>
+    {{-- Ciclo for --}}
+{{--
     @for($i=0; $i < 10; $i++)
-        <p>Producto {{$i}}</p>
+        <p>Producto {{$i}}</p>   --}}
          {{-- Ciclo if condicional  --}}
+         {{--
         @if ($i==3)
             <h2>Te hemos encontrado {{$i}}</h2>
         @endif
     @endfor
+    --}}
 
 </body>
 </html>
